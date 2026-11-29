@@ -542,15 +542,3 @@ This project builds upon previous work on:
 We thank the authors of these works for making their research publicly available.
 
 ---
-
-## License
-
-Please add an appropriate license to this repository before public release.
-
-If no license is specified, the repository should not be assumed to grant permission to reuse, modify, or redistribute the code.
-
----
-
-## Contact
-
-For questions regarding the implementation or experiments, please open an issue in this repository.
