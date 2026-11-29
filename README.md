@@ -526,20 +526,6 @@ Potential future experiments include:
 
 ---
 
-## Citation
-
-If you use this code or method in your research, please cite:
-
-```bibtex
-@inproceedings{adapscome2026,
-  title={AdaPS-COME: Adaptive Prediction-Set Reliability for Safe Test-Time Adaptation of Vision Transformers},
-  author={Anonymous},
-  year={2026}
-}
-```
-
----
-
 ## Acknowledgements
 
 This project builds upon previous work on:
